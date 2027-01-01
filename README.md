@@ -1,11 +1,17 @@
-<img src="./assets/header.svg" width="100%" alt="LegendKaymak — I build games, apps & experiments for the web" />
+<a href="https://legendkaymak.github.io">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.jpg" />
+    <img src="./assets/header.webp" width="100%" alt="LegendKaymak, every letter made from a different project" />
+  </picture>
+</a>
 
-<img src="./assets/title-about.svg" width="100%" alt="About" />
+## [legendkaymak.github.io](https://legendkaymak.github.io)
 
-<img src="./assets/about.svg" width="100%" alt="whoami: LegendKaymak — browser games, web apps, WebGL shaders and Android apps. English / Türkçe." />
+I make browser games, web apps, WebGL shaders and Android apps. Every letter up there comes from one of my projects.
 
-<a href="https://legendkaymak.github.io"><img src="./assets/hub.svg" width="100%" alt="legendkaymak.github.io — all my games and apps in one place" /></a>
+Tarayıcı oyunları, web uygulamaları, WebGL shader'ları ve Android uygulamaları yapıyorum. Yukarıdaki her harf bir projemden geliyor.
 
-<img src="./assets/title-tech.svg" width="100%" alt="Tech stack" />
-
-<img src="./assets/tech.svg" width="100%" alt="JavaScript, TypeScript, HTML5, CSS3, WebGL, Vite, PWA, Android, Vercel, Netlify" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg" />
+  <img src="./assets/tech-light.svg" width="100%" alt="JavaScript, TypeScript, HTML, CSS, WebGL, Vite, PWA, Android, Vercel, Netlify" />
+</picture>
